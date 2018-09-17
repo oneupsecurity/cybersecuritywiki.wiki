@@ -9,7 +9,7 @@ Persistent Cross-Site Scripting (XSS) occurs when user input gets stored on a se
 
 In the {{TODO}} application, {{TODO Explain what was vulnerable and why. If active XSS filtering was used to by the application, explain how it was bypassed. Include effected endpoints here}}
 
-The following code demonstrates where the vulnerability exists. Note on line {{TODO}}, the user controlled output {{TODO}} is not encoded for output, allowing {{TODO|string to be early terminated}}. This allows for arbitrary {{TODO|JavaScript}} to be injected into the page.
+The following code demonstrates where the vulnerability exists. Note on line {{TODO}}, the user controlled input {{TODO}} is not encoded for output, allowing {{TODO|string to be early terminated}}. This allows for arbitrary {{TODO|JavaScript}} to be injected into the page.
 
 From {{TODO place URL or filepath here}}:
 ~~~
