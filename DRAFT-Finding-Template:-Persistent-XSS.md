@@ -3,23 +3,23 @@
 
 ## Description
 
-The {{TODO}} application does not encode user controlled output input {{TODO|injecting the content into HTML}}. An attacker can embed malicious JavaScript into pages, which allows for {{TODO|privilege escalation|money to be stolen|insert highest impact statement here}}.
+The {{TODO}} application does not encode user controlled output input when {{TODO|injecting the content into HTML}}. An attacker can embed malicious {{TODO|JavaScript}} into pages, which allows for {{TODO|privilege escalation|money to be stolen|insert highest impact statement here}}.
 
-Persistent Cross-Site Scripting (XSS) occurs when user input gets stored on a server can be evaluated as a client-side browser script. This allows arbitrary actions to be performed on the site as the current user who is executing the malicious script.  An attacker can therefore create a script which grants themselves administrative privileges, if the script is executed by an Administrator. Additionally, XSS can be used to modify the websites DOM to phish users and steal credentials, or attack other internal or external applications.
+Persistent Cross-Site Scripting (XSS) occurs when user input gets stored on a server which can be evaluated as a client-side browser script. This allows arbitrary actions to be performed on the site as the current user who is executing the malicious script.  An attacker can therefore create a script which {{TODO|grants themselves administrative privileges, if the script is executed by an administrator}}. Additionally, XSS can be used to modify the websites' Document Object Model (DOM) to phish users and steal credentials, or attack other internal and external applications.
 
-In the {{TODO}} application, {{Explain what was vulnerable and why. If active XSS filtering was used to by the application, explain how it was bypassed.}}
+In the {{TODO}} application, {{TODO Explain what was vulnerable and why. If active XSS filtering was used to by the application, explain how it was bypassed.}}
 
 The following code demonstrates where the vulnerability exists. Note on line {{TODO}}, the user controlled output {{TODO}} is not encoded for output, allowing {{TODO|string to be early terminated}}. This allows for arbitrary {{TODO|JavaScript}} to be injected into the page.
 
-
+From {{TODO place URL or filepath here}}:
 ~~~
-{{Place Code Snippet Here}}
+{{TODO Place Code Snippet Here. Number lines so they can be referenced easier. Match numbers with original files.}}
 ~~~
-
 
 ## Proof of Concept
 
-{{Explain Reproduction Steps.}}
+{{TODO Explain Reproduction Steps. If exploit was written and not to long, paste here. Otherwise add a reference. 
+Paste HTTP request/response here too.}}
 
 
 ## Recommendations
