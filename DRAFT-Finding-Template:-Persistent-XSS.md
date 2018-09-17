@@ -3,7 +3,7 @@
 
 ## Description
 
-The {{TODO}} application does not encode user controlled output before {{TODO|injecting the content into HTML}}. An attacker can embed malicious JavaScript into pages, which allows for {{TODO|privilege escalation|money to be stolen|insert highest impact statement here}}.
+The {{TODO}} application does not encode user controlled output input {{TODO|injecting the content into HTML}}. An attacker can embed malicious JavaScript into pages, which allows for {{TODO|privilege escalation|money to be stolen|insert highest impact statement here}}.
 
 Persistent Cross-Site Scripting (XSS) occurs when user input gets stored on a server can be evaluated as a client-side browser script. This allows arbitrary actions to be performed on the site as the current user who is executing the malicious script.  An attacker can therefore create a script which grants themselves administrative privileges, if the script is executed by an Administrator. Additionally, XSS can be used to modify the websites DOM to phish users and steal credentials, or attack other internal or external applications.
 
