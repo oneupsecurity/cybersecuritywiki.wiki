@@ -7,7 +7,7 @@ The {{TODO}} application does not encode user controlled output input when {{TOD
 
 Persistent Cross-Site Scripting (XSS) occurs when user input gets stored on a server which can be evaluated as a client-side browser script. This allows arbitrary actions to be performed on the site as the current user who is executing the malicious script.  An attacker can therefore create a script which {{TODO|grants themselves administrative privileges, if the script is executed by an administrator}}. Additionally, XSS can be used to modify the websites' Document Object Model (DOM) to phish users and steal credentials, or attack other internal and external applications.
 
-In the {{TODO}} application, {{TODO Explain what was vulnerable and why. If active XSS filtering was used to by the application, explain how it was bypassed.}}
+In the {{TODO}} application, {{TODO Explain what was vulnerable and why. If active XSS filtering was used to by the application, explain how it was bypassed. Include effected endpoints here}}
 
 The following code demonstrates where the vulnerability exists. Note on line {{TODO}}, the user controlled output {{TODO}} is not encoded for output, allowing {{TODO|string to be early terminated}}. This allows for arbitrary {{TODO|JavaScript}} to be injected into the page.
 
@@ -15,6 +15,11 @@ From {{TODO place URL or filepath here}}:
 ~~~
 {{TODO Place Code Snippet Here. Number lines so they can be referenced easier. Match numbers with original files.}}
 ~~~
+
+
+Other locations in which were effected by Persistent XSS include:
+
+{{TODO insert list/table of effected locations if multiple are found. Add a quick description for each item. Each item should have a filenames, URL, and line number of vulnerability.}}
 
 ## Proof of Concept
 
