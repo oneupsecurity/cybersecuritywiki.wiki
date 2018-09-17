@@ -24,7 +24,7 @@ The following code demonstrates where the vulnerability exists. Note on line {{T
 
 ## Recommendations
 
-Encode output for the context it is being inserted into to prevent unintended interpretation. As there are many edge cases to consider when properly encoding output, use a templating engine which has been vetted for security issues. Ensure HTTP response `Content-Headers` are using the correct MIME type that correctly represents data being returned.
+Encode output for the context it is being inserted into to prevent unintended interpretation. As there are many edge cases to consider when properly encoding output, use a templating engine which has been vetted for security issues. Ensure HTTP response `Content-Headers` are using the correct MIME type that correctly represents the data being returned.
 
 {{TODO, mention Content security policies}
 
