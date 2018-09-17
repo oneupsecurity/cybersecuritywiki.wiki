@@ -31,7 +31,7 @@ Paste HTTP request/response here too.}}
 
 Encode output for the context it is being inserted into to prevent unintended interpretation. As there are many edge cases to consider when properly encoding output, use a templating engine which has been vetted for security vulnerabilities. Ensure HTTP response `Content-Type` headers are using the correct MIME type that correctly represents the data being returned.
 
-{{TODO, mention Content security policies}
+{{TODO, mention Content security policies}}
 
 
 ## References
