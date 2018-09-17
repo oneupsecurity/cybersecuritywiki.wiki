@@ -19,7 +19,7 @@ From {{TODO place URL or filepath here}}:
 
 Other locations in which were effected by Persistent XSS include:
 
-{{TODO insert list/table of effected locations if multiple are found. Add a quick description for each item. Each item should have a filenames, URL, and line number of vulnerability.}}
+{{TODO insert list/table of effected locations if multiple are found. Add a quick description for each item. Each item should have a filenames, URL, and line number of vulnerability. }}
 
 ## Proof of Concept
 
