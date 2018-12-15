@@ -1,6 +1,6 @@
 #### Interesting Writeups/Papers/Blog Entries, etc.
 
-Simple introduction to Elliptic Curve Math - https://hackernoon.com/what-is-the-math-behind-elliptic-curve-cryptography-f61b25253da3
+* Introduction to Elliptic Curve Math - https://hackernoon.com/what-is-the-math-behind-elliptic-curve-cryptography-f61b25253da3
 
 
 **Wargames/CTFs/Challenges**
