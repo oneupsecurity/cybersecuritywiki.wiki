@@ -2,6 +2,7 @@
 
 * Android privilege escalation to mediaserver from zero permissions - http://bits-please.blogspot.com/2016/01/android-privilege-escalation-to.html
 * Introduction to Elliptic Curve Math - https://hackernoon.com/what-is-the-math-behind-elliptic-curve-cryptography-f61b25253da3
+* A Hybrid Approach to Threat Modelling - https://pdfs.semanticscholar.org/550f/aeb15d64020c6a995c291b6b9f44f8be656d.pdf
 
 
 ## Wargames/CTFs/Challenges
