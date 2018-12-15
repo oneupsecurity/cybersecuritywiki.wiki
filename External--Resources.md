@@ -5,8 +5,8 @@ Simple introduction to Elliptic Curve Math - https://hackernoon.com/what-is-the-
 
 **Wargames/CTFs/Challenges**
 
-Cryptography Challenges - https://cryptopals.com
-ARM Assembly - https://microcorruption.com
+* Cryptography Challenges - https://cryptopals.com
+* ARM Assembly - https://microcorruption.com
 
 
 ### Useful Knowledge Bases
