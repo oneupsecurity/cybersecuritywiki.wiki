@@ -1,9 +1,9 @@
-#### Interesting Writeups/Papers/Blog Entries, etc.
+## Interesting Writeups/Papers/Blog Entries, etc.
 
 * Introduction to Elliptic Curve Math - https://hackernoon.com/what-is-the-math-behind-elliptic-curve-cryptography-f61b25253da3
 
 
-**Wargames/CTFs/Challenges**
+## Wargames/CTFs/Challenges
 
 * Cryptography Challenges - https://cryptopals.com
 * ARM Assembly - https://microcorruption.com
