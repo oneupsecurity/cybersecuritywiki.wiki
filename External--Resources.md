@@ -3,6 +3,10 @@
 Simple introduction to Elliptic Curve Math - https://hackernoon.com/what-is-the-math-behind-elliptic-curve-cryptography-f61b25253da3
 
 
+## Wargames/Challenges
+
+Cryptography Chalenges - http://cryptopals.com
+
 ### Common Weakness Enumeration
 https://cwe.mitre.org/ 
 
