@@ -1,14 +1,14 @@
-## Interesting Writeups/Papers/Blog Entries, etc. 
+**Interesting Writeups/Papers/Blog Entries, etc.** 
 
 Simple introduction to Elliptic Curve Math - https://hackernoon.com/what-is-the-math-behind-elliptic-curve-cryptography-f61b25253da3
 
 
-## Wargames/Challenges
+**Wargames/Challenges**
 
 Cryptography Chalenges - http://cryptopals.com
 
 
-## Other
+**Other**
 
 ### Common Weakness Enumeration
 https://cwe.mitre.org/ 
