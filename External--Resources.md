@@ -18,5 +18,6 @@
 * Common Weakness Enumeration - https://cwe.mitre.org
 * NIST - https://csrc.nist.gov/publications/sp800
 * OWASP - https://www.owasp.org/index.php/Main_Page
+* CERT Coding Standards - https://wiki.sei.cmu.edu/confluence/display/seccode/SEI+CERT+Coding+Standards
 
 
