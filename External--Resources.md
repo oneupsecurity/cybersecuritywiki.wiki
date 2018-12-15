@@ -12,6 +12,6 @@
 ## Useful Knowledge Bases
 
 * Common Weakness Enumeration - https://cwe.mitre.org
-* OWASP (Open Web Application Security Project) -  https://www.owasp.org/index.php/Main_Page
+* OWASP (Open Web Application Security Project) - https://www.owasp.org/index.php/Main_Page
 * NIST - https://csrc.nist.gov/publications/sp800
 
