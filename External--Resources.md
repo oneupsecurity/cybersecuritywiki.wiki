@@ -1,3 +1,8 @@
+## Dependency Checkers
+
+* Ruby - https://github.com/rubysec/bundler-audit . Make sure to use *bundle audit check --update* so vuln database is updated when scan occurs.
+
+
 ## Interesting Writeups/Papers/Blog Entries, etc.
 
 * Android privilege escalation to mediaserver from zero permissions - http://bits-please.blogspot.com/2016/01/android-privilege-escalation-to.html
