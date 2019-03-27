@@ -1,3 +1,7 @@
+Security Scanning Tools
+* SSH-Weak-DH  https://github.com/GDSSecurity/SSH-Weak-DH  - Check for weak diffie hellman paraemeters
+* SSHScan - https://github.com/ivanvza/sshscan - Check for weak ciphers
+
 ## Dependency Checkers
 
 * Ruby - https://github.com/rubysec/bundler-audit . Make sure to use *bundle audit check --update* so vuln database is updated when scan occurs.
