@@ -16,8 +16,9 @@ Security Scanning Tools
 * Key length strength comparison for various ciphers  - https://www.keylength.com 
 
 
-Static/Dynamic Analysis
-# Taint Nobody Got Time for Crash Analysis - https://talos-intelligence-site.s3.amazonaws.com/production/document_files/files/000/000/055/original/Taint_Nobody_Got_Time_for_Crash_Analysis.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIXACIED2SPMSC7GA%2F20191006%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20191006T152853Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=eb9946433eb81d60d92f878b33b7e7fa20e610dfbf545a29ef4d2eccf1ed21d2
+### Static/Dynamic Analysis
+
+Taint Nobody Got Time for Crash Analysis - https://talos-intelligence-site.s3.amazonaws.com/production/document_files/files/000/000/055/original/Taint_Nobody_Got_Time_for_Crash_Analysis.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIXACIED2SPMSC7GA%2F20191006%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20191006T152853Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=eb9946433eb81d60d92f878b33b7e7fa20e610dfbf545a29ef4d2eccf1ed21d2
 
 
 ## Wargames/CTFs/Challenges
