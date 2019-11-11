@@ -36,3 +36,7 @@ Taint Nobody Got Time for Crash Analysis - https://talos-intelligence-site.s3.am
 * CERT Coding Standards - https://wiki.sei.cmu.edu/confluence/display/seccode/SEI+CERT+Coding+Standards
 * MITRE ATT&CK - globally-accessible knowledge base of adversary tactics and techniques based on real-world observations  , https://attack.mitre.org
 
+
+## Crypto
+
+* https://en.wikipedia.org/wiki/Shamir%27s_Secret_Sharing
